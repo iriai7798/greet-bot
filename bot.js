@@ -49,7 +49,7 @@ client.on('guildMemberAdd', async member => {
 client.on('interactionCreate', async interaction => {
     // 1. 환영하기 버튼
     if (interaction.isButton() && interaction.customId === 'default_welcome') {
-        const stickerId = '1514907128861556846';
+        const stickerId = '1513247876304736286';
         const sticker = await interaction.guild.stickers.fetch(stickerId).catch(() => null);
         
         await interaction.reply({
