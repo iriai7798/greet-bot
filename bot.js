@@ -31,7 +31,7 @@ client.on('messageCreate', async message => {
 
 // 멤버 입장 시 환영 버튼
 client.on('guildMemberAdd', async member => {
-    const channelId = '1504511056792391792'; 
+    const channelId = '1421815318996586516'; 
     const channel = member.guild.channels.cache.get(channelId);
     if (!channel) return;
 
